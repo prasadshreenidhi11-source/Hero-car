@@ -1,37 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ferrari Amalfi Scroll Hero
 
-## Getting Started
+> A car reveal scrubbed frame by frame as you scroll.
 
-First, run the development server:
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_site-2ea44f?style=for-the-badge)](https://hero-car-delta.vercel.app) ![Stack](https://img.shields.io/badge/Built_with-Next.js-61DAFB?style=for-the-badge)
+
+## Preview
+
+<img width="1801" height="1017" alt="Ferrari Amalfi Scroll Hero hero section" src="https://github.com/user-attachments/assets/f363eb94-6533-476d-ab3a-6bc8a762eccd" />
+
+## About
+
+A reusable `HeroScrub` component that pins the screen and plays a 300-frame sequence on a canvas.
+
+## Features
+
+- Scroll-controlled 300-frame animation
+- Pinned card that expands to full screen
+- Respects the reduced-motion setting
+- Configurable titles, accent colour and frame source
+
+## Tech stack
+
+Next.js · React · TypeScript · Tailwind CSS · GSAP ScrollTrigger
+
+## Run it locally
+
+Requires Node.js 20 or newer.
 
 ```bash
+git clone https://github.com/prasadshreenidhi11-source/Hero-car.git
+cd Hero-car
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Note
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Design concept only, not affiliated with Ferrari. The animation frames are loaded from [duthiljean/ferrari-hero-demo](https://github.com/duthiljean/ferrari-hero-demo).
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-<img width="1801" height="1017" alt="image" src="https://github.com/user-attachments/assets/f363eb94-6533-476d-ab3a-6bc8a762eccd" />
+**Shreenidhi Prasad** · [GitHub](https://github.com/prasadshreenidhi11-source)
